@@ -35,7 +35,7 @@ With easy mode on, a test reply went like this (shortened):
 
 ## Add it to Claude
 
-1. Download [`easy-mode.zip`](easy-mode.zip). You don't need to open it.
+1. **[Download easy-mode.zip](https://github.com/YouKnowThatSite/easy-mode/raw/main/easy-mode.zip)**. You don't need to open it.
 2. In Claude, open **Customize**, then **Skills**. If you don't see that, look for **Plugins**.
 3. Choose **Add** or **+**, then **Upload a skill**, and pick the file you downloaded.
 
